@@ -1,0 +1,148 @@
+p {
+  margin-bottom: 0px !important;
+  line-height: 32px;
+  font-size: 18px;
+}
+
+h2 {
+  font-size: 32px !important;
+  line-height: 45px !important;
+}
+
+h3 {
+  font-size: 24px !important;
+  line-height: 32px !important;
+}
+
+li {
+  line-height: 32px;
+  font-size: 18px;
+}
+
+.block-30.block-30-sm, .block-30.block-30-sm .row {
+  min-height: 250px;
+  height: 35vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Oswald", sans-serif;
+}
+
+body, p, span, div, body, p, a, ul, li, ol {
+  font-family: "Open Sans", sans-serif;
+}
+
+#messagehere, #CtSpinner {
+  display: none;
+}
+
+.btn-donate {
+  background: #f79a4d;
+  color: #fff;
+  overflow: hidden;
+  padding: 10px 18px;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.btn-donate:hover {
+  background: #f58a2f;
+}
+
+.linehr {
+  opacity: 1;
+  border-top: 10px solid #f79a4d;
+  margin: 0px;
+  padding: 0px;
+}
+
+.prev-arrow, .next-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 999;
+  font-size: 15px;
+  background: transparent;
+  color: rgba(51, 51, 51, 0.4784313725);
+  border: 1px solid rgba(51, 51, 51, 0.4784313725);
+  left: -27px;
+  padding: 0px 0px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+}
+
+.prev-arrow:hover, .next-arrow:hover {
+  border: 1px solid #000;
+}
+
+.next-arrow {
+  right: -27px;
+  left: auto;
+}
+
+.prev-arrow:hover, .next-arrow:hover {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+body {
+  background: #fff !important;
+}
+
+h1 {
+  font-size: 35px !important;
+  margin-bottom: 15px !important;
+  font-weight: bold !important;
+}
+
+.policy-container h2 {
+  font-size: 30px !important;
+  margin-top: 25px !important;
+  font-weight: bold !important;
+}
+
+.policy-container p {
+  margin-bottom: 15px !important;
+  font-size: 20px !important;
+  color: #333 !important;
+}
+
+.policy-container table {
+  margin-top: 20px !important;
+}
+
+.policy-container table, .policy-container tr, .policy-container td, .policy-container th {
+  border: 1px solid #000;
+  font-size: 20px !important;
+  padding: 15px;
+}
+
+.policy-container ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+.policy-container ul li {
+  font-size: 20px !important;
+  color: #333 !important;
+  margin-bottom: 10px !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .policy-container ul, .policy-container li, .policy-container a, .policy-container p, .policy-container tr, .policy-container th, .policy-container table {
+    font-size: 16px !important;
+  }
+  .policy-container ul li {
+    font-size: 16px !important;
+  }
+  table, tr, td, th {
+    padding: 5px;
+  }
+  .policy-container h2 {
+    font-size: 24px !important;
+  }
+}/*# sourceMappingURL=policy.css.map */

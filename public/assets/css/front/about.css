@@ -1,0 +1,215 @@
+p {
+  margin-bottom: 0px !important;
+  line-height: 32px;
+  font-size: 18px;
+}
+
+h2 {
+  font-size: 32px !important;
+  line-height: 45px !important;
+}
+
+h3 {
+  font-size: 24px !important;
+  line-height: 32px !important;
+}
+
+li {
+  line-height: 32px;
+  font-size: 18px;
+}
+
+.block-30.block-30-sm, .block-30.block-30-sm .row {
+  min-height: 250px;
+  height: 35vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Oswald", sans-serif;
+}
+
+body, p, span, div, body, p, a, ul, li, ol {
+  font-family: "Open Sans", sans-serif;
+}
+
+#messagehere, #CtSpinner {
+  display: none;
+}
+
+.btn-donate {
+  background: #f79a4d;
+  color: #fff;
+  overflow: hidden;
+  padding: 10px 18px;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.btn-donate:hover {
+  background: #f58a2f;
+}
+
+.linehr {
+  opacity: 1;
+  border-top: 10px solid #f79a4d;
+  margin: 0px;
+  padding: 0px;
+}
+
+.prev-arrow, .next-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 999;
+  font-size: 15px;
+  background: transparent;
+  color: rgba(51, 51, 51, 0.4784313725);
+  border: 1px solid rgba(51, 51, 51, 0.4784313725);
+  left: -27px;
+  padding: 0px 0px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+}
+
+.prev-arrow:hover, .next-arrow:hover {
+  border: 1px solid #000;
+}
+
+.next-arrow {
+  right: -27px;
+  left: auto;
+}
+
+.prev-arrow:hover, .next-arrow:hover {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+body {
+  background: #fff !important;
+}
+
+.about-us-page h1 {
+  font-size: 28px !important;
+  margin-bottom: 15px !important;
+  font-weight: bold !important;
+}
+
+.about-us-page p {
+  margin-bottom: 12px !important;
+}
+
+.about-us-page .call-to-action-2 {
+  padding: 100px 0;
+  background-image: url(/images/call-to-action/call-to-action-bg.jpg);
+  background-size: cover;
+  color: #fff;
+}
+.about-us-page .call-to-action-2 h2 {
+  color: #fff !important;
+}
+.about-us-page .call-to-action {
+  padding: 100px 0;
+  background: url(/images/call-to-action/call-to-action-bg-2.jpg);
+  background-size: cover;
+}
+.about-us-page .call-to-action h2 {
+  color: #fff !important;
+}
+
+.about-us-page .wearengo ul {
+  margin: 0px !important;
+  padding: 0px !important;
+  margin-left: 0px !important;
+  list-style: none !important;
+  padding-left: 25px !important;
+}
+.about-us-page .wearengo ul li {
+  font-size: 18px !important;
+}
+.about-us-page .about-2 .checklist li:before {
+  position: absolute;
+  margin-right: 2px;
+  margin-left: -34px;
+  content: "\f375";
+  font-family: "themefisher-font";
+  opacity: 1;
+  border-radius: 50%;
+  padding: 2px 8px;
+  font-size: 20px;
+  top: -3px;
+}
+
+.donate-btn2 {
+  background-color: #f79a4d !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 12px 25px !important;
+  font-weight: 600 !important;
+  border-radius: 5px !important;
+}
+
+.about-us-page img {
+  width: 100% !important;
+}
+
+.about-us-page h2 {
+  color: black !important;
+  font-size: 32px !important;
+  font-weight: 500 !important;
+  margin-bottom: 15px !important;
+}
+
+.about-us-page ul {
+  margin-top: 15px !important;
+  padding-left: 20px !important;
+  font-size: 16px;
+  font-weight: 500;
+}
+.about-us-page ul li {
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 26px;
+  color: #23685d;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.button1:hover {
+  color: #fff !important;
+}
+
+.mission-section {
+  background: #23685d;
+}
+.mission-section h2, .mission-section p {
+  color: #fff;
+}
+
+.info-section {
+  background: #f7ce49;
+  padding: 30px 0px;
+}
+
+@media only screen and (max-width: 768px) {
+  .tool {
+    width: 49% !important;
+    margin-bottom: 6px !important;
+    margin-right: 0px !important;
+    height: 212px;
+    vertical-align: top;
+    padding: 15px 10px !important;
+  }
+  .stage {
+    height: auto !important;
+    margin-bottom: 30px !important;
+    margin-top: 15px !important;
+  }
+}/*# sourceMappingURL=about.css.map */

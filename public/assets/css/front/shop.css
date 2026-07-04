@@ -1,0 +1,157 @@
+@font-face {
+  font-family: "Gotham Book";
+  src: url("/assets/fonts/Gotham-Book.woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "ARIAL";
+  src: url("/assets/fonts/ARIAL.TTF");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Verveine Regular";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/verveineregular_1_1-webfont.woff2?v=1680085275") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Bold";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gothambold-webfont.woff2?v=1672812076") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Medium";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gothammedium-webfont.woff2?v=1672812214") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Book";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gotham_book_font_copy-webfont.woff2?v=1674479539") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+#all-section-padding {
+  padding: 50px 100px !important;
+  position: relative;
+}
+
+.main-heading {
+  display: inline-block;
+  background: #fff;
+  z-index: 1;
+  position: relative;
+  padding-right: 40px;
+  padding-left: 40px;
+  font-size: 26px;
+  text-transform: uppercase;
+  color: rgb(78, 45, 22);
+  font-weight: bold;
+}
+
+.hr-line {
+  margin-top: -38px !important;
+  margin-bottom: 30px !important;
+}
+.hr-line hr {
+  opacity: 1 !important;
+}
+
+@media screen and (max-width: 768px) {
+  #all-section-padding {
+    padding: 20px 0px !important;
+  }
+}
+body {
+  background: #fff !important;
+}
+
+.shop .variants {
+  width: 90%;
+  display: block;
+  padding: 8px 8px;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.shop .btn-div {
+  background: #445c32;
+  text-align: center;
+  color: #fff;
+  padding: 8px 0px;
+  font-weight: bold;
+}
+.shop .btn-div:hover {
+  background: rgb(78, 45, 22);
+}
+.shop hr {
+  margin: 0px !important;
+  border-color: #a7a7a7 !important;
+}
+.shop h2 {
+  font-size: 20px;
+}
+.shop .search {
+  width: 400px;
+  position: relative;
+  overflow: hidden;
+}
+.shop .search .submit {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  background: #131921;
+  color: #fff;
+  padding: 7px 20px;
+  border: 0px;
+}
+.shop .sortby {
+  margin-right: 20px;
+}
+.shop form select, .shop form input {
+  border: 1px solid #232323;
+}
+.shop .category {
+  margin-top: 5px !important;
+  margin-left: 15px !important;
+  margin-right: 15px !important;
+  margin-botttom: 15px !important;
+  color: rgb(78, 45, 22);
+}
+.shop .price {
+  margin-left: 15px !important;
+  margin-right: 15px !important;
+  margin-bottom: 15px !important;
+  font-weight: bold;
+}
+.shop .productcard {
+  border: 1px solid rgba(0, 0, 0, 0.1333333333);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.shop .productcard .hover-first-img {
+  display: block;
+}
+.shop .productcard .hover-second-img {
+  display: none !important;
+}
+.shop .productcard:hover .hover-first-img {
+  display: none !important;
+}
+.shop .productcard:hover .hover-second-img {
+  display: block !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .shop2 .row {
+    margin: 0px !important;
+  }
+  .shop2 .row .col-12 {
+    padding: 5px !important;
+  }
+}/*# sourceMappingURL=shop.css.map */

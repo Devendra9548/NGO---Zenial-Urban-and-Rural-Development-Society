@@ -1,0 +1,92 @@
+@font-face {
+  font-family: "Gotham Book";
+  src: url("/assets/fonts/Gotham-Book.woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "ARIAL";
+  src: url("/assets/fonts/ARIAL.TTF");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Verveine Regular";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/verveineregular_1_1-webfont.woff2?v=1680085275") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Bold";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gothambold-webfont.woff2?v=1672812076") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Medium";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gothammedium-webfont.woff2?v=1672812214") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham Book";
+  src: url("https://cdn.shopify.com/s/files/1/2598/1404/files/gotham_book_font_copy-webfont.woff2?v=1674479539") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+#all-section-padding {
+  padding: 50px 100px !important;
+  position: relative;
+}
+
+.main-heading {
+  display: inline-block;
+  background: #fff;
+  z-index: 1;
+  position: relative;
+  padding-right: 40px;
+  padding-left: 40px;
+  font-size: 26px;
+  text-transform: uppercase;
+  color: rgb(78, 45, 22);
+  font-weight: bold;
+}
+
+.hr-line {
+  margin-top: -38px !important;
+  margin-bottom: 30px !important;
+}
+.hr-line hr {
+  opacity: 1 !important;
+}
+
+@media screen and (max-width: 768px) {
+  #all-section-padding {
+    padding: 20px 0px !important;
+  }
+}
+.single-cart-page h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 45px;
+  margin-bottom: 15px;
+  color: #445c32;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+.single-cart-page table {
+  border: 1px solid rgba(0, 0, 0, 0.2666666667) !important;
+}
+.single-cart-page table th, .single-cart-page table td {
+  padding: 20px;
+}
+.single-cart-page .delete-cart i {
+  font-size: 20px !important;
+}
+.single-cart-page .btn-checkout {
+  background: #445c32 !important;
+  border-color: #445c32 !important;
+}
+.single-cart-page .btn-checkout:hover {
+  background: rgb(78, 45, 22) !important;
+}/*# sourceMappingURL=addtocard.css.map */

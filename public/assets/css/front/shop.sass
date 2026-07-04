@@ -1,0 +1,78 @@
+@import 'global.sass'
+
+body
+    background: #fff!important
+.shop
+    .variants
+        width: 90%
+        display: block
+        padding: 8px 8px
+        border-radius: 10px
+        margin-top: 20px
+        margin: auto
+        margin-top: 20px
+        margin-bottom: 20px
+    .btn-div
+        background: $green
+        text-align: center
+        color: #fff
+        padding: 8px 0px
+        font-weight: bold
+        &:hover
+            background: $brown
+    hr
+        margin: 0px!important
+        border-color: #a7a7a7 !important
+    h2
+        font-size: 20px
+    .search
+        width: 400px
+        position: relative
+        overflow: hidden
+        .submit
+            position: absolute
+            top: 0px
+            right: 0px
+            background: #131921
+            color: #fff
+            padding: 7px 20px
+            border: 0px
+    .sortby
+        margin-right: 20px
+    form
+        select,input
+            border: 1px solid #232323
+
+    .category
+        margin-top: 5px!important
+        margin-left: 15px!important
+        margin-right: 15px!important
+        margin-botttom: 15px!important
+        color: $brown
+
+    .price
+        margin-left: 15px!important
+        margin-right: 15px!important
+        margin-bottom: 15px!important
+        font-weight: bold
+
+    .productcard
+        border: 1px solid #0002
+        border-radius: 10px
+        overflow: hidden
+        .hover-first-img
+            display: block
+        .hover-second-img
+            display: none!important
+        &:hover
+            .hover-first-img
+                display: none!important
+            .hover-second-img
+                display: block!important
+
+@media only screen and (max-width:768px)
+    .shop2 
+        .row
+            margin: 0px !important
+            .col-12
+                padding: 5px !important
